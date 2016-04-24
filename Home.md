@@ -1,6 +1,8 @@
 Welcome to the StockHelper wiki!
 
 个人的一个兴趣爱好项目，同时欢迎感兴趣的朋友一起完善。
+
+
 基于PyQt开发。
 第一阶段功能定义(2016.04.24)：
 macd金叉选股
